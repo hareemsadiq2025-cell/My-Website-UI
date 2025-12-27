@@ -1,0 +1,87 @@
+body{
+
+background-color: rgb(30, 30, 109);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 650px;
+}
+#logo{
+background-clip: text;
+
+    color:blue;
+    font-family:cursive ;
+    background-image: url(./mt.jpeg);
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 100px;
+}
+#one{
+    color: white;
+}
+
+.navbar{
+    display: flex;
+}
+
+
+
+ul{
+    list-style: none;
+    display: flex;
+
+}
+li{
+    margin-left: 70px;
+    font-family: monospace;
+    color: white;
+    margin-top: 30px;
+}
+button{
+    background-color: transparent;
+    color: white;
+    border-radius: 15px;
+    height: 40px;
+    border: 2px solid white;
+    margin-left: 150px;
+    margin-bottom: 30px;
+}
+
+h1{
+    color: white;
+    font-size: 50px
+}
+span{
+    color: blue;
+}
+#o{
+    margin-left: 100px;
+}
+#e{
+        margin-left: 100px;
+color: white;
+
+}
+#btn{
+            margin-left: 100px;
+color: white;
+background-color: rgb(11, 91, 122);
+border: none;
+border-radius: 10px;
+}
+#id{
+    width:500px;
+    margin-left: 800px;
+    margin-top: -400px;
+}
+#h{
+    color: white;
+    text-align: center;
+    margin-top: -60px;
+}
+#s{
+     color: white;
+    text-align: center;
+        margin-top: -30px;
+        font-size: 20px;
+
+}
